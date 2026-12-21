@@ -1,0 +1,25 @@
+name: patternful
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ai
+  tags:
+    - ai
+    - image-generation
+    - video-generation
+    - audio
+    - design
+    - marketing
+    - remote
+about:
+  title: Patternful
+  description: "Image, video, audio, pattern and marketing tools for your AI assistant: generate, edit and finish"
+  icon: https://patternful.ai/app-icon/patternful-512.png
+remote:
+  transport_type: streamable-http
+  url: https://patternful.ai/api/mcp
+oauth:
+  - provider: patternful
+    secret: patternful.personal_access_token
+    env: PATTERNFUL_PERSONAL_ACCESS_TOKEN
